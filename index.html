@@ -155,6 +155,74 @@ button:focus-visible{outline:2px solid var(--teal-d);outline-offset:2px}
 .toast{border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<style id="sello">
+/* ===== Sello Espacio Sináptico (solo estilo; borra este bloque y el <link> para volver atrás) ===== */
+:root{--teal-d:#2a6f69;--teal:#d5ebe8;--gold:#785a18;--bg:#f2f7f6;--card:#fff;--soft:#e4f0ee;--col:#e9f2f0;--line:#d8e6e3;--ink:#17302d;--muted:#5a6e6b;
+ --fill:#2a6f69;--on-fill:#fff;--raya:#785a18;--r:18px;--shadow:0 1px 2px rgba(23,48,45,.06),0 6px 18px rgba(42,111,105,.09);
+ --serif:Fraunces,"Iowan Old Style",Georgia,serif;--sans:Figtree,"Avenir Next","Trebuchet MS",sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101716;--card:#19221f;--soft:#1f3532;--col:#141d1b;--line:#2b3b37;--ink:#e9f1ef;--muted:#9db0ac;--teal:#24524d;--teal-d:#7fd0c7;--gold:#e6c885;--raya:#d9b564}}
+:root[data-theme="dark"]{--bg:#101716;--card:#19221f;--soft:#1f3532;--col:#141d1b;--line:#2b3b37;--ink:#e9f1ef;--muted:#9db0ac;--teal:#24524d;--teal-d:#7fd0c7;--gold:#e6c885;--raya:#d9b564}
+body{font-family:var(--sans)}
+h1,h2,h3,.brand strong,.area strong,.col-head,.grp,.stat strong,#lform-t,.pinbox>b{font-family:var(--serif);letter-spacing:0}
+h1{color:var(--teal-d);font-weight:700}.eyebrow{color:var(--gold)}
+
+/* Encabezado */
+header{background:var(--card);border-bottom:2px solid var(--raya);backdrop-filter:none;-webkit-backdrop-filter:none}
+.brand strong{color:var(--teal-d);font-size:15px;font-weight:700}
+.brand img{border-radius:50%}
+.me,.bell{border-color:var(--line)}
+@media(max-width:380px){.brand strong{font-size:13px}.brand img{width:32px;height:32px}header{padding-left:10px;padding-right:10px}}
+
+/* Pestañas */
+nav.tabs{background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(42,111,105,.07)}
+nav.tabs button.on{color:var(--teal-d);font-weight:800}
+nav.tabs button.on::before{left:32%;right:32%;height:3px;border-radius:3px;background:var(--raya)}
+.views button{border-radius:999px;padding:6px 13px}
+
+/* Chips y resumen */
+.chip{border-color:var(--line);color:var(--ink)}
+.chip b{background:var(--card);color:var(--gold);font-size:13px;font-weight:800;padding:0 4px}
+.chip.on{background:var(--fill);color:var(--on-fill);border-color:var(--fill)}
+.chip.on b{background:var(--card);color:var(--gold);padding:1px 7px}
+.stat{background:var(--card)}.stat strong{color:var(--gold);font-weight:700}
+
+/* Tarjetas de tarea */
+.task{border:1px solid var(--line);border-left:5px solid var(--teal-d);border-radius:14px;box-shadow:var(--shadow);padding:14px}
+.task h3{font-size:16px;font-weight:600;line-height:1.3}
+.msg,.cm{border-radius:14px}.msg.mine{border-color:var(--teal-d)}
+
+/* Áreas */
+.area{border:1px solid var(--line);border-top:4px solid var(--raya);border-radius:16px;box-shadow:var(--shadow)}
+.area strong{font-size:15.5px;color:var(--teal-d)}
+
+/* Paneles */
+.panel,.stat{border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.panel{padding:16px}.panel h2{color:var(--teal-d);font-weight:600}
+.pinbox,#avm .box{border-radius:var(--r)}
+@media(min-width:900px){.col{border-radius:var(--r)}.sheet{border-radius:24px}}
+
+/* Botones en píldora */
+.btn,.sts button,.who-choice,#t-origin{border-radius:999px!important}
+.btn{background:var(--fill);border-color:var(--fill);color:var(--on-fill);padding-left:18px;padding-right:18px}
+.btn.sec{background:var(--card);color:var(--teal-d);border:1px solid color-mix(in srgb,var(--teal-d) 40%,var(--card))}
+.btn.teal{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
+.btn.danger{color:var(--red)}
+.sts button.on{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
+.kinds button.on{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
+.fab{background:var(--fill);color:var(--on-fill)}
+.new{background:var(--fill);color:var(--on-fill)}
+.filters input,.filters select,input,select,textarea{border-radius:14px}
+.sheet{border-radius:24px 24px 0 0}
+
+/* Barra de avance */
+.bar{height:9px;background:var(--soft);border-radius:999px}
+.bar i{background:var(--teal-d);border-radius:999px}
+input[type=range]{accent-color:var(--teal-d);box-shadow:none}
+input[type=checkbox]{accent-color:var(--teal-d)}
+
+@media(min-width:900px){nav.tabs{box-shadow:none}nav.tabs button.on::before{top:auto;bottom:0;left:24%;right:24%}}
+</style>
 </head>
 <body>
 
@@ -1118,5 +1186,83 @@ document.addEventListener("submit", function(e){
 boot();
 </script>
 
+<!-- ===== Foto de perfil (bloque independiente; bórralo para quitar la función) ===== -->
+<style>
+.av.con-foto{background-size:cover!important;background-position:center!important;color:transparent!important}
+#foto-box{display:flex;align-items:center;gap:14px;padding:4px 16px 14px;margin-bottom:12px;flex:none;border-bottom:1px solid var(--line)}
+#foto-box .av{width:72px;height:72px;font-size:26px}
+#foto-box .acts{margin:0}
+</style>
+<script>
+(function(){
+ const fotos={};let suscrito=false,guardando=false;
+ const valida=s=>typeof s==="string"&&/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(s);
+ const caja=document.createElement("div");caja.id="foto-box";caja.hidden=true;
+ caja.innerHTML='<span class="av" id="foto-prev"></span><div><b>Mi foto</b><div class="acts"><button type="button" class="btn sm" id="foto-subir">Subir foto</button><button type="button" class="btn sec sm" id="foto-quitar">Quitar</button><button type="button" class="btn sec sm" data-act="close">Cerrar</button></div></div><input type="file" id="foto-file" accept="image/*" hidden>';
+ $("#who-b").before(caja);
+ const archivo=caja.querySelector("#foto-file"),subir=caja.querySelector("#foto-subir"),quitar=caja.querySelector("#foto-quitar"),prev=caja.querySelector("#foto-prev");
+
+ function poner(el,persona){
+  const img=persona&&fotos[persona];
+  el.classList.toggle("con-foto",!!img);
+  el.style.backgroundImage=img?'url("'+img+'")':"";
+ }
+ function pintar(){
+  document.querySelectorAll(".av").forEach(el=>{
+   const persona=el===prev||el.id==="me-av"?me:PEOPLE.find(p=>p[0]===el.textContent.trim());
+   poner(el,persona);
+  });
+  caja.hidden=!me;quitar.hidden=!(me&&fotos[me]);
+  const inicial=me?me[0]:"";if(prev.textContent!==inicial)prev.textContent=inicial;
+ }
+ new MutationObserver(pintar).observe(document.body,{childList:true,subtree:true});
+
+ // Espera a que la app abra su conexión (después de iniciar sesión).
+ const espera=setInterval(()=>{
+  if(!db||suscrito)return;
+  suscrito=true;clearInterval(espera);
+  db.collection("avatars").onSnapshot(sn=>{
+   Object.keys(fotos).forEach(k=>delete fotos[k]);
+   sn.docs.forEach(d=>{const x=d.data();if(PEOPLE.includes(d.id)&&x&&valida(x.img))fotos[d.id]=x.img});
+   pintar();
+  },e=>console.error("Fotos:",e));
+ },700);
+
+ // Recorta al centro y reduce a 192 px para que pese poco.
+ function reducir(file){return new Promise((ok,mal)=>{
+  const url=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{const l=Math.min(im.naturalWidth,im.naturalHeight),c=document.createElement("canvas");c.width=c.height=192;
+   const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,192,192);
+   g.drawImage(im,(im.naturalWidth-l)/2,(im.naturalHeight-l)/2,l,l,0,0,192,192);
+   URL.revokeObjectURL(url);ok(c.toDataURL("image/jpeg",.82))};
+  im.onerror=()=>{URL.revokeObjectURL(url);mal(new Error("imagen"))};
+  im.src=url;
+ })}
+
+ async function guardar(file){
+  const persona=me;
+  if(!persona||guardando)return;
+  if(!db){toast("Sin conexión: inténtalo en un momento");return}
+  guardando=true;subir.disabled=quitar.disabled=true;
+  try{
+   if(file){
+    let img;try{img=await reducir(file)}catch(e){toast("No se pudo leer esa imagen. Prueba con JPG o PNG.");return}
+    await db.collection("avatars").doc(persona).set({img:img,ts:Date.now()});
+    fotos[persona]=img;toast("Foto guardada");
+   }else{
+    await db.collection("avatars").doc(persona).delete();
+    delete fotos[persona];toast("Foto quitada");
+   }
+   pintar();
+  }catch(e){console.error(e);toast("No se pudo guardar la foto")}
+  finally{guardando=false;subir.disabled=quitar.disabled=false}
+ }
+ subir.addEventListener("click",()=>archivo.click());
+ archivo.addEventListener("change",()=>{const f=archivo.files[0];archivo.value="";if(f)guardar(f)});
+ quitar.addEventListener("click",()=>guardar(null));
+ document.querySelector(".me").addEventListener("click",pintar);
+ pintar();
+})();
+</script>
 </body>
 </html>
